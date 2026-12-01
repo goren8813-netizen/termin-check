@@ -1,0 +1,2 @@
+# termin-check
+Check nbg 
