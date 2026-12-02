@@ -6,7 +6,7 @@ import urllib.request
 
 from playwright.sync_api import sync_playwright
 
-START_URL = (START_URL = ("https://www.terminland.de/noris-psychotherapie/online/ADHS_new/default.aspx"
+START_URL = ("https://www.terminland.de/noris-psychotherapie/online/ADHS_new/default.aspx"
              "?m=39059&ll=OJbL2&dpp=OJbL2&step=1&dlgid=2254736358"
              "&ha2291013099=2291025408&v2364649380=2391792645&css=1&ldlg=1")
 NTFY_TOPIC = os.environ["NTFY_TOPIC"]
