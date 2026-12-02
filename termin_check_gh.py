@@ -6,12 +6,12 @@ import urllib.request
 
 from playwright.sync_api import sync_playwright
 
-START_URL = ("https://www.terminland.de/noris-psychotherapie/online/EGE/default.aspx"
-             "?m=39059&ll=OJ1Ie&dpp=OJ1Ie&step=1&ha2291013099=2291027614"
-             "&a3490688072=2254736319&css=1&ldlg=1")
+START_URL = (START_URL = ("https://www.terminland.de/noris-psychotherapie/online/ADHS_new/default.aspx"
+             "?m=39059&ll=OJbL2&dpp=OJbL2&step=1&dlgid=2254736358"
+             "&ha2291013099=2291025408&v2364649380=2391792645&css=1&ldlg=1")
 NTFY_TOPIC = os.environ["NTFY_TOPIC"]
 WARTESCHLANGE_MAX_SEC = 150
-CLICK_STEPS = ["Nürnberg", "Weiter"]
+CLICK_STEPS = ["ADHS-Abklärung", "Weiter"]
 NO_SLOT_PHRASES = ["keine freien termine"]
 
 TIME_RE = re.compile(r"\b([01]?\d|2[0-3]):[0-5]\d\b")
